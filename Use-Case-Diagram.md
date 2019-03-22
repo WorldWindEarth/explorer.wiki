@@ -1,0 +1,2 @@
+![alt text](https://github.com/WorldWindEarth/explorer/blob/develop/docs/images/HighLevelUseCases.png "Use Case Diagram") 
+###### _The figure above shows the high level use case diagram for the Explorer._
